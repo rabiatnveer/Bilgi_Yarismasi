@@ -175,6 +175,7 @@
             this.label4.Size = new System.Drawing.Size(60, 32);
             this.label4.TabIndex = 12;
             this.label4.Text = "label4";
+            this.label4.Visible = false;
             // 
             // label5
             // 
@@ -184,6 +185,7 @@
             this.label5.Size = new System.Drawing.Size(60, 32);
             this.label5.TabIndex = 13;
             this.label5.Text = "label5";
+            this.label5.Visible = false;
             // 
             // Form1
             // 
